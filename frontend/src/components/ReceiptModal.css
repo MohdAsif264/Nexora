@@ -1,0 +1,114 @@
+.receipt-modal {
+  max-width: 600px;
+}
+
+.receipt-content {
+  padding: 1rem 0;
+}
+
+.receipt-section {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.receipt-section:last-of-type {
+  border-bottom: none;
+}
+
+.receipt-section h3 {
+  color: #667eea;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.receipt-section p {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.receipt-items {
+  margin-top: 1rem;
+}
+
+.receipt-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-info .qty {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.item-price {
+  text-align: right;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.receipt-total {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 1.8rem;
+  margin: 1.5rem 0;
+}
+
+.receipt-footer {
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.receipt-footer .note {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: #999;
+}
+
+.close-receipt-btn {
+  width: 100%;
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1.5rem;
+  transition: background 0.3s;
+}
+
+.close-receipt-btn:hover {
+  background: #5568d3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .receipt-item {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .item-price {
+    text-align: left;
+  }
+
+  .receipt-total {
+    font-size: 1.5rem;
+  }
+}
+

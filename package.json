@@ -1,0 +1,21 @@
+{
+  "name": "nexora",
+  "version": "1.0.0",
+  "description": "Full-stack mock e-commerce shopping cart application",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start": "cd backend && npm start",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\""
+  },
+  "keywords": [
+    "e-commerce",
+    "shopping-cart",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
